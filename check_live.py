@@ -43,7 +43,10 @@ def main() -> int:
         response = requests.post(
             SITE_UPDATE_URL,
             json=payload,
-            headers={"Authorization": f"Bearer {TIKTOK_UPDATE_TOKEN}"},
+            headers={
+    "X-Tiktok-Token": TIKTOK_UPDATE_TOKEN,
+    "Authorization": f"Bearer {TIKTOK_UPDATE_TOKEN}",
+},
             timeout=25,
         )
         response.raise_for_status()
