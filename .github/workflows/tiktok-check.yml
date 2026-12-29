@@ -27,7 +27,6 @@ jobs:
 
       - name: TikTok LIVE Status prüfen und an STRATO senden
         env:
-          TIKTOK_USERNAME: nalolorec
           SITE_UPDATE_URL: ${{ secrets.SITE_UPDATE_URL }}
           TIKTOK_UPDATE_TOKEN: ${{ secrets.TIKTOK_UPDATE_TOKEN }}
         run: python check_live.py
