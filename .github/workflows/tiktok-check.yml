@@ -2,9 +2,9 @@
 name: TikTok LIVE Prüfung
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "*/5 * * * *"
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -25,7 +25,7 @@ jobs:
       - name: Abhängigkeiten installieren
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          python -m pip install -r requirements.txt
 
       - name: TikTok LIVE Status prüfen
-       run: python check_live.py
+        run: python check_live.py
