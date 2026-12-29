@@ -28,4 +28,4 @@ jobs:
           pip install -r requirements.txt
 
       - name: TikTok LIVE Status prüfen
-       run: python checker/check_live.py
+        run: python "Checker/Checker/check_live.py"
